@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="metalCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="50%" stop-color="#0F0F12"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <linearGradient id="chromeBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
+    </linearGradient>
+  </defs>
+  <!-- Crisp Swiss Graphic Soundboard Badge -->
+  <g transform="rotate(2 256 256)">
+    <!-- Outer Die-cut Silver Border -->
+    <rect x="44" y="68" width="424" height="376" rx="44" fill="#E4E4E7"/>
+    <!-- Inner Matte Obsidian Plate -->
+    <rect x="58" y="82" width="396" height="348" rx="34" fill="url(#metalCard)"/>
+    <!-- Top Chrome Header Bar -->
+    <rect x="86" y="110" width="340" height="44" rx="10" fill="#18181B" stroke="#3F3F46" stroke-width="2"/>
+    <circle cx="114" cy="132" r="7" fill="#E4E4E7"/>
+    <text x="134" y="139" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="18" letter-spacing="2" fill="#D4D4D8">AUDIO STICKER</text>
+    <!-- Equalizer Bars -->
+    <rect x="104" y="218" width="24" height="58" rx="12" fill="url(#chromeBar)"/>
+    <rect x="142" y="184" width="24" height="92" rx="12" fill="url(#chromeBar)"/>
+    <rect x="180" y="168" width="24" height="108" rx="12" fill="url(#chromeBar)"/>
+    <rect x="218" y="200" width="24" height="76" rx="12" fill="url(#chromeBar)"/>
+    <rect x="256" y="176" width="24" height="100" rx="12" fill="url(#chromeBar)"/>
+    <rect x="294" y="210" width="24" height="66" rx="12" fill="url(#chromeBar)"/>
+    <rect x="332" y="190" width="24" height="86" rx="12" fill="url(#chromeBar)"/>
+    <rect x="370" y="226" width="24" height="50" rx="12" fill="url(#chromeBar)"/>
+    <!-- Bold Condensed Callout -->
+    <rect x="86" y="308" width="340" height="88" rx="18" fill="#E4E4E7"/>
+    <text x="256" y="366" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="900" font-size="46" letter-spacing="4" fill="#09090B">SOUND ON</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="vinylGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="50%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F4F5"/>
+      <stop offset="50%" stop-color="#A1A1AA"/>
+      <stop offset="100%" stop-color="#E4E4E7"/>
+    </linearGradient>
+  </defs>
+  <!-- Die-cut sticker border -->
+  <circle cx="256" cy="256" r="228" fill="#E4E4E7"/>
+  <!-- Main Vinyl Disc -->
+  <circle cx="256" cy="256" r="214" fill="url(#vinylGrad)"/>
+  <!-- Grooves -->
+  <circle cx="256" cy="256" r="194" fill="none" stroke="#3F3F46" stroke-width="2" opacity="0.7"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#52525B" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#3F3F46" stroke-width="2" opacity="0.7"/>
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#52525B" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="256" cy="256" r="122" fill="none" stroke="#3F3F46" stroke-width="2" opacity="0.7"/>
+  <!-- Metallic light sheen arcs -->
+  <path d="M 110 140 A 185 185 0 0 1 215 76" fill="none" stroke="#E4E4E7" stroke-width="8" stroke-linecap="round" opacity="0.22"/>
+  <path d="M 402 372 A 185 185 0 0 1 297 436" fill="none" stroke="#E4E4E7" stroke-width="8" stroke-linecap="round" opacity="0.22"/>
+  <!-- Center Silver Label -->
+  <circle cx="256" cy="256" r="88" fill="url(#silverGrad)"/>
+  <circle cx="256" cy="256" r="78" fill="none" stroke="#18181B" stroke-width="3"/>
+  <!-- Typography on label -->
+  <text x="256" y="228" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="800" font-size="26" letter-spacing="2" fill="#09090B">BASS</text>
+  <text x="256" y="298" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="800" font-size="24" letter-spacing="3" fill="#09090B">DROP</text>
+  <!-- Center Spindle Hole -->
+  <circle cx="256" cy="256" r="16" fill="#09090B"/>
+  <circle cx="256" cy="256" r="6" fill="#71717A"/>
+  <!-- Bottom-right metallic badge tag -->
+  <rect x="302" y="388" width="134" height="46" rx="10" fill="#18181B" stroke="#E4E4E7" stroke-width="4"/>
+  <text x="369" y="418" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-weight="700" font-size="20" fill="#F4F4F5">33 RPM</text>
+</svg>

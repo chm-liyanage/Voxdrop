@@ -1,0 +1,11 @@
+node_modules/
+build/
+build-sea/
+dist/
+release/
+.data/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example

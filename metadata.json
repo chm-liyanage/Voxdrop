@@ -1,0 +1,5 @@
+{
+  "name": "SoundSticker",
+  "description": "Create WhatsApp beta audio stickers with 512x512 WebP visuals and Ogg/Opus sound tracks, and send them directly through WhatsApp Linked Devices.",
+  "requestFramePermissions": ["microphone"]
+}
